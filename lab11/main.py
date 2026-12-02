@@ -40,7 +40,7 @@ travel_minutes = np.array([
 ])
 
 fig, ax = plt.subplots(figsize = (8 ,4))
-ax.hist(travel_minutes, bins=6, edgecolor="black")
+ax.hist(travel_minutes, bins=6, edgecolor="black", rwidth=0.9)
 ax.set_title("Время на дорогу до университета")
 ax.set_xlabel("Время, мин")
 ax.set_ylabel("Число студентов")
