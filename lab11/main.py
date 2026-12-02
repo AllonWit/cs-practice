@@ -45,6 +45,7 @@ ax.set_title("Время на дорогу до университета")
 ax.set_xlabel("Время, мин")
 ax.set_ylabel("Число студентов")
 ax.grid(axis="y")
+fig.tight_layout()
 fig.savefig(charts / "03_travel_time.png", bbox_inches="tight")
 plt.close(fig)
 
