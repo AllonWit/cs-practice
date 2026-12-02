@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from pathlib import Path
 
-charts = Path("charts")
+charts = Path(__file__).resolve().parent / "charts"
 charts.mkdir(exist_ok=True)
 
 # Задание 1. Посещения библиотеки
